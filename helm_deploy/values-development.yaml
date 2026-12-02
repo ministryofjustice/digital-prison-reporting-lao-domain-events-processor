@@ -15,7 +15,7 @@ generic-service:
   batchjobs:
     - name: reconciliation
       type: reconciliation
-      schedule: "30 19 * * *"
+      schedule: "30 19 * * 1-5"
 
   scheduledDowntime:
     enabled: true
